@@ -1,0 +1,1 @@
+This would be a favicon file for the BlerjeShitje project.

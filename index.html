@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlerjeShitje — Njoftime të vogla</title>
+  <meta name="description" content="Marketplace i thjeshtë për njoftime blerje & shitje në Shqipëri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm4 4h6v2H9V9zm0 4h6v2H9v-2z" fill="currentColor"/>
+        </svg>
+        <span>Blerje<span class="accent">Shitje</span></span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Hap mbyll menunë</span>
+        ☰
+      </button>
+
+      <nav id="primary-nav" class="nav">
+        <ul>
+          <li><a href="#" class="active">Kreu</a></li>
+          <li><a href="#kategori">Kategori</a></li>
+          <li><a href="#njoftime">Njoftime</a></li>
+          <li><a href="#post">Posto</a></li>
+        </ul>
+        <div class="auth">
+          <a class="btn ghost" href="#login">Hyr</a>
+          <a class="btn" href="#register">Regjistrohu</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Kërkim -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Gjej, bli, shiti — thjesht.</h1>
+        <p>Marketplace i thjeshtë për njoftime blerje & shitje në Shqipëri.</p>
+
+        <form class="search" action="#" method="get">
+          <label class="sr-only" for="q">Kërko</label>
+          <input id="q" name="q" type="search" placeholder="Kërko njoftime..." />
+          <select id="location" name="location" aria-label="Qyteti">
+            <option value="">Qyteti</option>
+            <option>Tiranë</option>
+            <option>Durrës</option>
+            <option>Shkodër</option>
+            <option>Vlorë</option>
+            <option>Elbasan</option>
+            <option>Fier</option>
+            <option>Kukës</option>
+            <option>Korçë</option>
+          </select>
+          <button class="btn" type="submit">Kërko</button>
+        </form>
+
+        <div class="quick-actions">
+          <a class="chip" href="#post">+ Posto njoftim</a>
+          <a class="chip" href="#kategori">Shfleto kategori</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kategori -->
+    <section id="kategori" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kategori kryesore</h2>
+          <a class="link" href="#">Shiko të gjitha →</a>
+        </div>
+
+        <div class="grid cats">
+          <!-- Kategoritë kryesore (të frymëzuara, por jo kopjuar) -->
+          <a class="cat" href="#" data-cat="makina">
+            <div class="ico">🚗</div>
+            <div class="info">
+              <h3>Makina & Pjesë</h3>
+              <p>Makina, moto, pjesë këmbimi</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="banesa">
+            <div class="ico">🏠</div>
+            <div class="info">
+              <h3>Banesa</h3>
+              <p>Qira & Shitje, garsoniere, apartamente</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="pune">
+            <div class="ico">💼</div>
+            <div class="info">
+              <h3>Punë & Shërbime</h3>
+              <p>Punësime, kurse, riparime, transport</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="teknologji">
+            <div class="ico">📱</div>
+            <div class="info">
+              <h3>Teknologji</h3>
+              <p>Telefona, laptopë, pajisje</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="mobilje">
+            <div class="ico">🛋️</div>
+            <div class="info">
+              <h3>Mobilje & Shtëpi</h3>
+              <p>Mobilje, elektroshtepiake, dekor</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="mode">
+            <div class="ico">👗</div>
+            <div class="info">
+              <h3>Modë & Aksesorë</h3>
+              <p>Veshje, këpucë, ora, xhevahire</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="sport">
+            <div class="ico">⚽</div>
+            <div class="info">
+              <h3>Sport & Hobi</h3>
+              <p>Bicikleta, pajisje sportive, muzikë</p>
+            </div>
+          </a>
+
+          <a class="cat" href="#" data-cat="tjera">
+            <div class="ico">📦</div>
+            <div class="info">
+              <h3>Të Tjera</h3>
+              <p>Gjithçka tjetër që nuk hyn më lart</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Njoftime placeholder (zbrazët by default; popullohen nga JS me shembuj) -->
+    <section id="njoftime" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Njoftime të fundit</h2>
+          <div class="filters">
+            <select id="cityFilter" aria-label="Filtro sipas qytetit">
+              <option value="">Të gjithë qytetet</option>
+              <option>Tiranë</option>
+              <option>Durrës</option>
+              <option>Shkodër</option>
+              <option>Vlorë</option>
+            </select>
+            <select id="catFilter" aria-label="Filtro sipas kategorisë">
+              <option value="">Të gjitha kategoritë</option>
+              <option value="makina">Makina & Pjesë</option>
+              <option value="banesa">Banesa</option>
+              <option value="pune">Punë & Shërbime</option>
+              <option value="teknologji">Teknologji</option>
+              <option value="mobilje">Mobilje & Shtëpi</option>
+              <option value="mode">Modë & Aksesorë</option>
+              <option value="sport">Sport & Hobi</option>
+              <option value="tjera">Të Tjera</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="adsGrid" class="grid ads">
+          <!-- Popullohet nga JS me shembuj "placeholder" -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Posto njoftim (placeholder form pa backend) -->
+    <section id="post" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Posto një njoftim</h2>
+          <p>Formë bazë (placeholder). Do lidhet me backend-in tonë më vonë.</p>
+        </div>
+
+        <form class="form" id="postForm">
+          <div class="form-row">
+            <label for="title">Titulli</label>
+            <input id="title" name="title" type="text" placeholder="p.sh. iPhone 12 128GB" required />
+          </div>
+
+          <div class="form-row">
+            <label for="category">Kategoria</label>
+            <select id="category" name="category" required>
+              <option value="">Zgjidh...</option>
+              <option value="makina">Makina & Pjesë</option>
+              <option value="banesa">Banesa</option>
+              <option value="pune">Punë & Shërbime</option>
+              <option value="teknologji">Teknologji</option>
+              <option value="mobilje">Mobilje & Shtëpi</option>
+              <option value="mode">Modë & Aksesorë</option>
+              <option value="sport">Sport & Hobi</option>
+              <option value="tjera">Të Tjera</option>
+            </select>
+          </div>
+
+          <div class="form-row grid-2">
+            <div>
+              <label for="price">Çmimi (€)</label>
+              <input id="price" name="price" type="number" min="0" step="1" placeholder="p.sh. 120" required />
+            </div>
+            <div>
+              <label for="city">Qyteti</label>
+              <input id="city" name="city" type="text" placeholder="p.sh. Tiranë" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="desc">Përshkrimi</label>
+            <textarea id="desc" name="desc" rows="4" placeholder="Detajet e njoftimit..." required></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="images">Foto (placeholder)</label>
+            <input id="images" name="images" type="file" multiple accept="image/*" />
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Ruaj (placeholder)</button>
+            <button class="btn ghost" type="reset">Pastro</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="y"></span> BlerjeShitje • Made with ❤️</p>
+      <nav class="footer-nav">
+        <a href="#">Rreth nesh</a>
+        <a href="#">Kontakt</a>
+        <a href="#">Termat</a>
+        <a href="#">Privatësia</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
